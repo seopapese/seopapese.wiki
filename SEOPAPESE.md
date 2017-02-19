@@ -1,10 +1,6 @@
-SEOPAPESE
+# SEOPAPESE
 
-seopapese
-
- 
-
-O que é SEOPAPESE
+O que é [SEOPAPESE](www.seomais.com.br/seopapese/)
 
 Recentemente o site darkent.com lançou um desafio de SEO que vai até o final de fevereiro.
 Para participar é necessário ter registro no fórum blackhat cujo meu nome de usuário é gabrielwohlfart.
